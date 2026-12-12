@@ -5075,41 +5075,41 @@
     },
     {
       "captureDate": "2026-12-12",
-      "capturedAt": "2026-12-12T00:30:49.449Z",
+      "capturedAt": "2026-12-12T23:06:14.497Z",
       "period": "last-week",
-      "total": 29099,
+      "total": 28398,
       "versions": [
         {
           "version": "1.0.9",
-          "downloads": 11266
+          "downloads": 11401
         },
         {
           "version": "1.0.10",
-          "downloads": 5651
+          "downloads": 6123
         },
         {
           "version": "1.0.6",
-          "downloads": 5366
+          "downloads": 4912
         },
         {
           "version": "1.0.4",
-          "downloads": 3203
+          "downloads": 2712
         },
         {
           "version": "1.0.7",
-          "downloads": 1825
+          "downloads": 1692
         },
         {
           "version": "1.0.3",
-          "downloads": 1376
+          "downloads": 1160
         },
         {
           "version": "1.0.2",
-          "downloads": 253
+          "downloads": 237
         },
         {
           "version": "1.0.5",
-          "downloads": 147
+          "downloads": 149
         },
         {
           "version": "1.0.0",
