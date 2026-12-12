@@ -5072,6 +5072,58 @@
           "downloads": 2
         }
       ]
+    },
+    {
+      "captureDate": "2026-12-12",
+      "capturedAt": "2026-12-12T00:30:49.449Z",
+      "period": "last-week",
+      "total": 29099,
+      "versions": [
+        {
+          "version": "1.0.9",
+          "downloads": 11266
+        },
+        {
+          "version": "1.0.10",
+          "downloads": 5651
+        },
+        {
+          "version": "1.0.6",
+          "downloads": 5366
+        },
+        {
+          "version": "1.0.4",
+          "downloads": 3203
+        },
+        {
+          "version": "1.0.7",
+          "downloads": 1825
+        },
+        {
+          "version": "1.0.3",
+          "downloads": 1376
+        },
+        {
+          "version": "1.0.2",
+          "downloads": 253
+        },
+        {
+          "version": "1.0.5",
+          "downloads": 147
+        },
+        {
+          "version": "1.0.0",
+          "downloads": 7
+        },
+        {
+          "version": "1.0.8",
+          "downloads": 3
+        },
+        {
+          "version": "1.0.1",
+          "downloads": 2
+        }
+      ]
     }
   ]
 }
