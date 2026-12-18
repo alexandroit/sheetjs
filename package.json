@@ -1,6 +1,6 @@
 {
 	"name": "@stackline/xlsx",
-	"version": "1.0.10",
+	"version": "1.0.11",
 	"author": "sheetjs",
 	"description": "SheetJS-compatible spreadsheet parser and writer with Stackline security hardening",
 	"keywords": [
@@ -205,14 +205,16 @@
 	},
 	"overrides": {
 		"eslint": {
-			"minimatch": "11.0.4"
+			"minimatch": "11.0.18"
 		},
 		"@eslint/config-array": {
-			"minimatch": "11.0.4"
+			"minimatch": "11.0.18"
 		},
 		"mocha": {
-			"glob": "14.0.3",
-			"minimatch": "11.0.4"
-		}
+			"glob": "14.0.9",
+			"minimatch": "11.0.18"
+		},
+		"glob@>=14.0.0 <15.0.0": "14.0.9",
+		"minimatch@>=11.0.0 <12.0.0": "11.0.18"
 	}
 }
